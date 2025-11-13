@@ -1,0 +1,9 @@
+dataset_size: 20000
+lookup_count: 5000
+hash_total_ms: 1.9003001507371664
+array_total_ms: 2034.908999921754
+hash_avg_us: 0.3800600301474333
+array_avg_us: 406.9817999843508
+hash_hits: 2500
+array_hits: 2500
+speedup_x: 1070.8355725448794
